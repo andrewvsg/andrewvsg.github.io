@@ -14,10 +14,13 @@ body {
   min-height: 100svh;
   display: grid;
   place-items: center;
-  padding: 48px 24px 96px;
+  padding: 80px 24px;
 }
 
-main { width: min(100%, 620px); }
+main {
+  width: min(100%, 620px);
+  text-align: center;
+}
 
 footer {
   position: absolute;
